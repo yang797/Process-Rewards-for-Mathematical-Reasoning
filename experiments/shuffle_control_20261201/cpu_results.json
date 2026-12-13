@@ -1,0 +1,34 @@
+{
+  "17": {
+    "eligible": 827,
+    "groups": 1152,
+    "replicates": [
+      {
+        "changed": 730,
+        "rows_changed": 2982,
+        "mean_correlation": -0.00407414768912698
+      },
+      {
+        "changed": 748,
+        "rows_changed": 2949,
+        "mean_correlation": 0.008614250900937228
+      }
+    ]
+  },
+  "42": {
+    "eligible": 786,
+    "groups": 1152,
+    "replicates": [
+      {
+        "changed": 696,
+        "rows_changed": 2765,
+        "mean_correlation": -0.025253204862858487
+      },
+      {
+        "changed": 701,
+        "rows_changed": 2820,
+        "mean_correlation": -0.03876477162177326
+      }
+    ]
+  }
+}
