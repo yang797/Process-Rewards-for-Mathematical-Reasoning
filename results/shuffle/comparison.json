@@ -1,0 +1,110 @@
+{
+  "pairs": 1,
+  "metrics": {
+    "math500": {
+      "per_pair": [
+        {
+          "replicate": 0,
+          "cb_pct": 52.0,
+          "sh_pct": 54.2,
+          "diff_pp": -2.1999999999999997,
+          "wins": 16,
+          "losses": 27
+        }
+      ],
+      "mean_diff_pp": -2.1999999999999997,
+      "conditional_ci95_pp": [
+        -4.8,
+        0.4
+      ]
+    },
+    "gsm8k": {
+      "per_pair": [
+        {
+          "replicate": 0,
+          "cb_pct": 67.02047005307051,
+          "sh_pct": 66.26231993934799,
+          "diff_pp": 0.7581501137225171,
+          "wins": 75,
+          "losses": 65
+        }
+      ],
+      "mean_diff_pp": 0.7581501137225171,
+      "conditional_ci95_pp": [
+        -0.9855951478392722,
+        2.577710386656558
+      ]
+    },
+    "validation": {
+      "per_pair": [
+        {
+          "replicate": 0,
+          "cb_pct": 54.0,
+          "sh_pct": 54.2,
+          "diff_pp": -0.2,
+          "wins": 22,
+          "losses": 23
+        }
+      ],
+      "mean_diff_pp": -0.2,
+      "conditional_ci95_pp": [
+        -2.8000000000000003,
+        2.4
+      ]
+    }
+  },
+  "signals": {
+    "Cb_s0": {
+      "eligible_groups": 801,
+      "changed_groups": 0,
+      "wrong_positive": 0,
+      "mean_within_group_r": 1.0,
+      "generated_tokens": 6188950,
+      "arm": "Cb",
+      "replicate": 0,
+      "engine_seed": 0,
+      "initial": "c634db8e3d4f356f71e8cbea2b4b79b90d9d7c0a58073b5046841d26da44f7f7",
+      "steps": 288,
+      "loss_rows": 9216,
+      "seconds": 6120.753040371463,
+      "peak_GiB": 35.520283699035645,
+      "restart_events": [],
+      "mean_correct_min_score_by_third": [
+        0.6564096874473169,
+        0.6499487887660554,
+        0.6528043393429869
+      ]
+    },
+    "Sh_s0": {
+      "eligible_groups": 825,
+      "changed_groups": 723,
+      "wrong_positive": 0,
+      "mean_within_group_r": 0.0017422818119096422,
+      "generated_tokens": 6101031,
+      "arm": "Sh",
+      "replicate": 0,
+      "engine_seed": 0,
+      "initial": "c634db8e3d4f356f71e8cbea2b4b79b90d9d7c0a58073b5046841d26da44f7f7",
+      "steps": 288,
+      "loss_rows": 9216,
+      "seconds": 6171.204531360418,
+      "peak_GiB": 35.520283699035645,
+      "restart_events": [],
+      "mean_correct_min_score_by_third": [
+        0.638680427461272,
+        0.6611566618091904,
+        0.6534825024967161
+      ]
+    }
+  },
+  "preupdate": {
+    "diff_pp": -0.18446180555555555,
+    "per_pair_pp": [
+      -0.18446180555555555
+    ],
+    "question_ci95_pp": [
+      -1.3671875,
+      0.9982638888888888
+    ]
+  }
+}
